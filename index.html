@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tricki</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+            <h1>Tic Tac Toe</h1>
+        <p>Presiona "START" para iniciar</p>
+        <button id="startBtn">START</button>
+    <div id="game"></div>
+
+    <div class="alert" id="customAlert" aria-live="polite" role="dialog" aria-modal="true">
+        <div class="alert__panel">
+            <div class="alert__title">Juego terminado</div>
+            <p class="alert__message" id="alertMessage"></p>
+            <button class="alert__button" id="alertCloseBtn" type="button">Aceptar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
